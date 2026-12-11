@@ -253,7 +253,7 @@ let userSchema = mongoose.Schema({
 
 },{timestamps:true})
 
-let userModel = mongoose.model("users",userSchema);
+
 
 app.post("/register",(req,res)=>{
     let body = req.body;
